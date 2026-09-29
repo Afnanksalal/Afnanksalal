@@ -62,18 +62,6 @@ outgrow the folder named `test/`.
 
 <br>
 
-### some numbers github made up about me
-
-<br>
-
- <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=afnanksalal&theme=github_dark"
-    width="100%"
-  />
-</p>
-
-<br>
-
 <details>
 <summary><code>cat /var/log/afnan.log</code></summary>
 
