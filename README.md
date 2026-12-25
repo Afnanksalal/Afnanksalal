@@ -8,6 +8,13 @@
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3000&pause=900&center=true&vCenter=true&width=600&lines=software+%2F+hardware+%2F+whatever+is+in+between;currently+arguing+with+rustc;probably+overengineering+something;yes%2C+it+worked+on+my+machine" />
 </p>
 
+<p align="center">
+  <a href="https://www.afnanksalal.com">portfolio</a> ·
+  <a href="https://blogs.afnanksalal.com">blogs</a> ·
+  <a href="https://links.afnanksalal.com">links</a> ·
+  <a href="mailto:hello@afnanksalal.com">hello@afnanksalal.com</a>
+</p>
+
 
 ## About
 
